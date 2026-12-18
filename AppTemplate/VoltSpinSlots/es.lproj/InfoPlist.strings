@@ -1,2 +1,4 @@
-"NSCameraUsageDescription" = "Haz una foto para guardarla en tu cápsula.";
-"NSPhotoLibraryAddUsageDescription" = "Guarda una foto, un collage, una postal o un fondo de pantalla en tu fototeca.";
+"NSUserTrackingUsageDescription" = "Usamos un identificador del dispositivo para vincular esta instalación con los anuncios que viste en otras apps o sitios web.";
+"NSCameraUsageDescription" = "La app usa la cámara para hacer las fotos que quieras añadir y las guarda en este iPhone.";
+"NSPhotoLibraryUsageDescription" = "La app añade las fotos que seleccionas y guarda una copia en este iPhone.";
+"NSPhotoLibraryAddUsageDescription" = "La app solo guarda fotos en tu fototeca cuando tú lo decides.";

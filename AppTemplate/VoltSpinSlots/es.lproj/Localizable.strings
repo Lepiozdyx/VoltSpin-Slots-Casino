@@ -105,7 +105,7 @@
 "Opens in " = "Se abre en ";
 "Partly" = "En parte";
 "Pass the phone" = "Pasa el móvil";
-"Photos and notes stay in the app on this iPhone. No accounts, tracking or uploads. Only share items you choose. The reels are for fun. Do not store secrets. Removing the app removes its local data." = "Las fotos y notas se guardan en la app de este iPhone. Sin cuentas, seguimiento ni envíos. Comparte solo lo que quieras. Los rodillos son para divertirse. No guardes secretos. Al eliminar la app se borran sus datos locales.";
+"Photos and notes are stored locally on this iPhone." = "Las fotos y las notas se guardan localmente en este iPhone.";
 "Play" = "Juegos";
 "Playroom" = "Sala de juegos";
 "Prediction" = "Predicción";

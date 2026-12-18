@@ -297,11 +297,7 @@ struct SettingsPage: View {
                 ).padding(.top, 8)
             }.plate()
             DisclosureGroup(L("Storage & privacy")) {
-                Text(
-                    L(
-                        "Photos and notes stay in the app on this iPhone. No accounts, tracking or uploads. Only share items you choose. The reels are for fun. Do not store secrets. Removing the app removes its local data."
-                    )
-                ).padding(.vertical)
+                Text(L("Photos and notes are stored locally on this iPhone.")).padding(.vertical)
                 Text(store.storage)
             }.plate()
             if store.all.contains(where: \.demo) {

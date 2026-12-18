@@ -2,16 +2,18 @@
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
 <plist version="1.0">
 <dict>
-	<key>FirebaseAppDelegateProxyEnabled</key>
-	<false/>
 	<key>NSAppTransportSecurity</key>
 	<dict>
 		<key>NSAllowsArbitraryLoads</key>
 		<true/>
 	</dict>
-	<key>UIBackgroundModes</key>
-	<array>
-		<string>fetch</string>
-	</array>
+	<key>NSUserTrackingUsageDescription</key>
+	<string>We use a device identifier to match this installation to ads you saw in other apps or on websites.</string>
+	<key>NSCameraUsageDescription</key>
+	<string>The app uses the camera to take photos you want to add. It saves them on this iPhone.</string>
+	<key>NSPhotoLibraryUsageDescription</key>
+	<string>The app adds the photos you select and stores a copy on this iPhone.</string>
+	<key>NSPhotoLibraryAddUsageDescription</key>
+	<string>The app saves photos to your library only when you choose to save them.</string>
 </dict>
 </plist>

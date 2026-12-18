@@ -1,2 +1,4 @@
-"NSCameraUsageDescription" = "Capture a photo to put in your vault.";
-"NSPhotoLibraryAddUsageDescription" = "Save a selected photo, collage, postcard or wallpaper to your library.";
+"NSUserTrackingUsageDescription" = "We use a device identifier to match this installation to ads you saw in other apps or on websites.";
+"NSCameraUsageDescription" = "The app uses the camera to take photos you want to add. It saves them on this iPhone.";
+"NSPhotoLibraryUsageDescription" = "The app adds the photos you select and stores a copy on this iPhone.";
+"NSPhotoLibraryAddUsageDescription" = "The app saves photos to your library only when you choose to save them.";
